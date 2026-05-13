@@ -1,0 +1,4 @@
+#!/bin/bash
+echo "--- Đang cài đặt thư viện Python cần thiết ---"
+pip3 install pyotp keyring SecretStorage pyzbar Pillow
+chmod +x /usr/bin/autopassword2fa

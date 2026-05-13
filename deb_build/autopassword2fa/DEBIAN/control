@@ -1,0 +1,8 @@
+Package: autopassword2fa
+Version: 1.0.0
+Section: utils
+Priority: optional
+Architecture: amd64
+Maintainer: DucAnh <ducanh@example.com>
+Depends: python3, python3-pyqt5, xclip, libsecret-1-0, libzbar0, python3-pip
+Description: Automatic VPN Password and TOTP Generator for Ubuntu.
